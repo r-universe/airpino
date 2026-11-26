@@ -8,3 +8,6 @@
 [submodule "HistDAWass"]
 	path = HistDAWass
 	url = https://github.com/airpino/histdawass
+[submodule "vcdinteractive"]
+	path = vcdinteractive
+	url = https://github.com/airpino/vcdinteractive
