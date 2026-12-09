@@ -5,6 +5,9 @@
 [submodule "DDAWASS"]
 	path = DDAWASS
 	url = https://github.com/airpino/ddawass
+[submodule "DistrViz"]
+	path = DistrViz
+	url = https://github.com/airpino/distrviz
 [submodule "HistDAWass"]
 	path = HistDAWass
 	url = https://github.com/airpino/histdawass
